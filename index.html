@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday 🎉</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <!-- 🎈 Step 1: Landing Page -->
+  <section id="step1" class="active">
+    <h1>🎉 Happy Birthday Gargi🎂</h1>
+    <p>Make a wish & blow the candles 🎂</p>
+
+    <!-- Cake Animation -->
+    <div class="cake">
+      <div class="plate"></div>
+      <div class="layer layer1"></div>
+      <div class="layer layer2"></div>
+      <div class="layer layer3"></div>
+
+      <!-- Candles -->
+      <div class="candle candle1"><div class="flame"></div></div>
+      <div class="candle candle2"><div class="flame"></div></div>
+      <div class="candle candle3"><div class="flame"></div></div>
+    </div>
+
+    <!-- Button hidden until candles blow out -->
+    <button id="startBtn" style="display:none;" onclick="nextStep(2)">Start the Journey</button>
+  </section>
+
+  <!-- 🎞️ Step 2: Slideshow -->
+  <section id="step2">
+    <div class="slideshow">
+      <img id="slideImg" src="./images/photo.jpg" alt="Memory 1">
+      <p id="caption" class="caption">✨ "Happy Birthday to the reason I smile a little brighter, laugh a little louder, and love a lot deeper." 💫💓</p>
+    </div>
+    <button onclick="nextSlide()">Next Photo</button>
+    <button onclick="nextStep(3)">Next Surprise</button>
+  </section>
+
+  <!-- 🖼️ Step 3: Rotating Memory Carousel -->
+  <section id="step3">
+    <h2>Love You Dear 💕</h2>
+    <div class="carousel">
+      <img src="./images/rphoto1.jpg" alt="Memory 1">
+      <img src="./images/rphoto2.jpg" alt="Memory 2">
+      <img src="./images/rphoto3.jpg" alt="Memory 3">
+      <img src="./images/rphoto4.jpg" alt="Memory 4">
+      <img src="./images/rphoto5.jpg" alt="Memory 5">
+    </div>
+    <button onclick="nextStep(4)">Continue</button>
+  </section>
+
+  <!-- 💌 Step 4: Special Message -->
+  <section id="step4">
+    <h2>My Special Wish for You 💌</h2>
+    <p id="specialMessage">Dear Gargi🎂,<br>
+    You are the most amazing person in my life.<br>
+    Thank you for all the beautiful memories.<br>
+    Wishing you endless happiness and love on your special day! 🎂🎶</p>
+  
+  <h4 class="dedication">Dedicated to You 💖</h4>
+  <p class="poem">
+    চাঁদপানা মুখ যে তার জুড়ি মেলা ভার<br>
+    হাসলে যেন হারিয়ে গেলাম হয়েই গেলাম তার<br>
+    কথায় আবার সে ফুলঝুরি বকতে পারে সে বটে<br>
+    তাই তো তারে লুকিয়ে রেখেছি আপন মনপটে
+  </p>
+    <button onclick="nextStep(5)">Final Surprise</button>
+  </section>
+
+  <!-- 🎆 Step 5: Finale -->
+  <section id="step5" class="finale">
+    <h1>🎆 Happy Birthday Once Again, Gargi! 🎉</h1>
+    <p>Here’s to many more memories together 💙</p>
+    <div class="balloons">
+      <div class="balloon"></div>
+      <div class="balloon"></div>
+      <div class="balloon"></div>
+      <div class="balloon"></div>
+    </div>
+    <button onclick="replayJourney()">Replay Journey</button>
+    <button onclick="goToMemories()">Go to Memories Showcase</button>
+
+  </section>
+  
+<section id="step6" class="memories-showcase">
+  <div class="memories-content">
+    <h2 id="memory-title">AI Fantasy 🤖</h2>
+    <div class="book" id="photo-book">
+      <!-- Pages will be dynamically injected -->
+    </div>
+    <p id="memory-quote">"Here’s your AI version. Believe me, it’s not even 1% as sweet as you.💡"</p>
+    
+    <button id="next-page" onclick="nextPage()">Next Page ➡</button>
+    <button id="next-memory" onclick="nextMemory()">Next Album 🎞️</button>
+    <button id="return-btn" onclick="returnToFinale()">⬅ Return to Finale</button>
+  </div>
+</section>
+
+
+
+  <!-- Background Music -->
+<audio id="bgMusic" src="yoursong.mp3" autoplay loop muted></audio>
+
+  <script src="script.js"></script>
+</body>
+</html>
